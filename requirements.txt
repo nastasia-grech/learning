@@ -1,0 +1,10 @@
+asgiref==3.11.1
+distlib==0.4.0
+Django==4.2.29
+filelock==3.19.1
+platformdirs==4.4.0
+python-discovery==1.2.1
+sqlparse==0.5.5
+typing_extensions==4.15.0
+tzdata==2026.1
+virtualenv==21.2.0
